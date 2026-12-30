@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比系统 · 世界枪械设计谱系</title>
+<meta name="description" content="最多 4 件枪械并排对比。">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/app.js"></script></head>
+<body><header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><b>世界枪械设计谱系</b><span>FIREARMS · DESIGN · LINEAGE</span></a>
+<button class="nav-toggle" aria-label="菜单">菜单</button>
+<nav class="nav"><a href="index.html" class="">首页</a><a href="atlas.html" class="">图集</a><a href="lineage.html" class="">谱系</a><a href="designers/index.html" class="">设计者</a><a href="mechanisms/index.html" class="">原理</a><a href="collection/index.html" class="">藏品</a><a href="compare.html" class="active">对比</a><a href="timeline.html" class="">时间</a><a href="methodology.html" class="">方法</a><a href="channels.html" class="">频道</a><a href="gallery/index.html" class="">图库</a><a href="compare.html" style="border:0">[<span id="trayCount">0</span>]</a></nav>
+</div></header><main><div class="wrap"><div class="breadcrumb"><a href="index.html">首页</a><span>/</span>对比</div>
+<div style="padding:24px 0 0"><div class="kicker">COMPARE UP TO 4</div><h1 class="display" style="font-size:clamp(34px,5vw,64px);margin:8px 0 4px">对比系统</h1>
+<p class="lede">在图集里点“+ 对比”，最多 4 件。表内按年代、设计者、生产模式、口径、重量、初速等字段并排比较；重量/长度/初速会标出最大与最小。</p></div>
+<div id="compareWrap"></div></div>
+<div class="compare-tray open" id="compareTray"><div class="inner"><span class="label">COMPARE</span><div id="trayItems" style="display:flex;gap:6px;flex-wrap:wrap"></div><button class="clear" onclick="QP.clearTray()">清空</button><a class="go" href="atlas.html">继续选 →</a></div></div>
+<script src="assets/data/firearms.js"></script>
+<script src="assets/js/compare.js"></script></main><footer class="footer"><div class="wrap footer-inner">
+<div><b>世界枪械设计谱系</b><br>设计者 · 生产模式 · 发火与自动原理 · 谱系 · 公开资料研究<br>
+<a href="methodology.html">研究方法</a> · <a href="references.html">资料来源</a> · <a href="gallery/index.html">总图库</a> · <a href="sponsor.html">赞助</a></div>
+<div>数据版本 2026-12-12 · 图片来自 Wikimedia Commons / 公开资料<br>静态站点，离线可开；原图缺失处留空，不用替代图。</div>
+</div></footer>
